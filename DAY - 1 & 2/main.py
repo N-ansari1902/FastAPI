@@ -1,3 +1,5 @@
+# DAY - 1 & 2 : Introduction to API; Introduction and theory of FastAPI; Building 1st API.
+
 from fastapi import FastAPI
 
 app = FastAPI()

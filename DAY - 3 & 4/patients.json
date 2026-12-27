@@ -1,0 +1,7 @@
+{
+    "P001" : {"name": "A", "city": "a", "age": 1, "gender": "female", "height": 1.65, "weight": 90.0, "bmi": 33.06, "verdict": "P"},
+    "P002" : {"name": "B", "city": "b", "age": 2, "gender": "male", "height": 2.65, "weight": 80.0, "bmi": 25.00, "verdict": "Q"},
+    "P003" : {"name": "C", "city": "c", "age": 3, "gender": "female", "height": 3.65, "weight": 70.0, "bmi": 30.01, "verdict": "R"},
+    "P004" : {"name": "D", "city": "d", "age": 4, "gender": "male", "height": 2.65, "weight": 50.0, "bmi": 29.54, "verdict": "S"},
+    "P005" : {"name": "E", "city": "e", "age": 5, "gender": "female", "height": 1.65, "weight": 60.0, "bmi": 27.41, "verdict": "T"}
+}
